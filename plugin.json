@@ -1,0 +1,13 @@
+{
+  "name": "kinetix-themes",
+  "displayName": "Kinetix Shader & Optical Themes",
+  "version": "1.0.0",
+  "description": "Precision optical, shader-baked caustic, and 16-bit Kerala monsoon themes crafted with WCAG AA readability and GPU-composited motion.",
+  "author": {
+    "name": "Apoorv A S",
+    "url": "https://apoorv.qzz.io"
+  },
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/apoorv-xs/kinetix-themes"
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Kinetix Shader and Optical Themes">
+  <defs>
+    <linearGradient id="kx-ring" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38b2ac"/>
+      <stop offset="52%" stop-color="#7c8f99"/>
+      <stop offset="100%" stop-color="#d49b54"/>
+    </linearGradient>
+    <linearGradient id="kx-prism" x1="36" y1="28" x2="92" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2b8a87"/>
+      <stop offset="100%" stop-color="#c4833d"/>
+    </linearGradient>
+  </defs>
+  <!-- ~10% transparent outer padding (content sits inside x/y 13..115) -->
+  <circle cx="64" cy="64" r="46" fill="none" stroke="url(#kx-ring)" stroke-width="5.5"/>
+  <circle cx="64" cy="64" r="35" fill="none" stroke="#8a949e" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- Optical aperture blades / isometric refractive lens -->
+  <polygon points="64,26 94,46 84,84 44,84 34,46" fill="url(#kx-prism)" fill-opacity="0.22" stroke="url(#kx-ring)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M44 84 L64 42 L84 84 Z" fill="none" stroke="url(#kx-ring)" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="64" cy="62" r="7" fill="url(#kx-ring)"/>
+  <!-- Precision crosshair ticks -->
+  <line x1="64" y1="14" x2="64" y2="23" stroke="#38b2ac" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="64" y1="105" x2="64" y2="114" stroke="#d49b54" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="14" y1="64" x2="23" y2="64" stroke="#38b2ac" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="105" y1="64" x2="114" y2="64" stroke="#d49b54" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

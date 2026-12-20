@@ -1,0 +1,57 @@
+{
+  "id": "monsoon-crt",
+  "label": "Monsoon CRT",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0f181d",
+    "foreground": "#e8eceb",
+    "primary": "#e2a243",
+    "primaryForeground": "#1a1308",
+    "codeForeground": "#c8dce0",
+    "sidebar": "#0b1216",
+    "card": "#152128e0",
+    "homeGlow": "#d4943a30",
+    "border": "#7fa6b326",
+    "cardBorder": "#d9a24c30",
+    "link": "#7ec4cf",
+    "success": "#74c798",
+    "warning": "#e6b450",
+    "error": "#e8786d",
+    "sidebarStrong": "#090f12",
+    "cardStrong": "#142027f5",
+    "borderStrong": "#7fa6b348",
+    "cardBorderStrong": "#d9a24c55"
+  },
+  "syntax": {
+    "comment": "#769099",
+    "punctuation": "#9cb1b8",
+    "property": "#e2b974",
+    "deleted": "#e8786d",
+    "inserted": "#74c798",
+    "tag": "#df8a63",
+    "constant": "#e6b450",
+    "number": "#f0a95b",
+    "string": "#8ecf9f",
+    "attrName": "#9ec4cc",
+    "builtin": "#7ec4cf",
+    "operator": "#b8c7cc",
+    "variable": "#e8eceb",
+    "attrValue": "#8ecf9f",
+    "keyword": "#e8a54a",
+    "function": "#7ec4cf",
+    "className": "#f0cf88",
+    "regex": "#de9578"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/monsoon-crt.svg",
+      "rendering": "pixelated",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/monsoon-crt.svg",
+      "rendering": "pixelated",
+      "opacity": 0.22
+    }
+  }
+}

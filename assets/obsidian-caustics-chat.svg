@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <style>
+    .bg { fill: #0c0f14; }
+    .veil-l { opacity: 0.48; animation: kx-drift-l 16s ease-in-out infinite alternate; transform-origin: 0px 450px; }
+    .veil-r { opacity: 0.42; animation: kx-drift-r 20s ease-in-out infinite alternate; transform-origin: 1440px 450px; }
+    .hairline { stroke: #63c5be; stroke-opacity: 0.10; stroke-width: 1; fill: none; }
+    .tick { stroke: #d8b88a; stroke-opacity: 0.20; stroke-width: 1; }
+    @keyframes kx-drift-l {
+      0% { transform: translateY(-18px) scale(1); opacity: 0.36; }
+      100% { transform: translateY(18px) scale(1.04); opacity: 0.56; }
+    }
+    @keyframes kx-drift-r {
+      0% { transform: translateY(14px) scale(1.03); opacity: 0.34; }
+      100% { transform: translateY(-16px) scale(1); opacity: 0.50; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .veil-l, .veil-r { animation: none; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="edge-l" cx="0%" cy="22%" r="36%">
+      <stop offset="0%" stop-color="#2c6f73" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#14232d" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0c0f14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="edge-r" cx="100%" cy="76%" r="34%">
+      <stop offset="0%" stop-color="#7c6345" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#1f232c" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0c0f14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect class="bg" width="1440" height="900"/>
+  <rect class="veil-l" width="1440" height="900" fill="url(#edge-l)"/>
+  <rect class="veil-r" width="1440" height="900" fill="url(#edge-r)"/>
+  <!-- Ultra-clean edge-framed optical hairlines leaving center reading lane untouched -->
+  <path class="hairline" d="M 32 48 L 32 852 M 1408 48 L 1408 852"/>
+  <path class="hairline" d="M 32 48 L 118 48 M 1322 48 L 1408 48 M 32 852 L 118 852 M 1322 852 L 1408 852"/>
+  <line class="tick" x1="24" y1="220" x2="40" y2="220"/>
+  <line class="tick" x1="24" y1="450" x2="44" y2="450"/>
+  <line class="tick" x1="24" y1="680" x2="40" y2="680"/>
+  <line class="tick" x1="1400" y1="220" x2="1416" y2="220"/>
+  <line class="tick" x1="1396" y1="450" x2="1416" y2="450"/>
+  <line class="tick" x1="1400" y1="680" x2="1416" y2="680"/>
+</svg>

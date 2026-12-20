@@ -1,0 +1,57 @@
+{
+  "id": "optical-grid-light",
+  "label": "Optical Grid",
+  "mode": "light",
+  "seeds": {
+    "background": "#f4f1ea",
+    "foreground": "#1e1c19",
+    "primary": "#b83b22",
+    "primaryForeground": "#fcfaf5",
+    "codeForeground": "#302c26",
+    "sidebar": "#ece8df",
+    "card": "#fbf9f4eb",
+    "homeGlow": "#c441271c",
+    "border": "#1e1c1922",
+    "cardBorder": "#1e1c192b",
+    "link": "#a8351e",
+    "success": "#1f6f47",
+    "warning": "#8a5a0a",
+    "error": "#a82424",
+    "sidebarStrong": "#e6e1d7",
+    "cardStrong": "#fffdf9fa",
+    "borderStrong": "#1e1c1942",
+    "cardBorderStrong": "#1e1c1952"
+  },
+  "syntax": {
+    "comment": "#69655c",
+    "punctuation": "#545047",
+    "property": "#7d4b1f",
+    "deleted": "#a82424",
+    "inserted": "#1f6f47",
+    "tag": "#a8351e",
+    "constant": "#854f0a",
+    "number": "#8c4a14",
+    "string": "#236341",
+    "attrName": "#6e4b1e",
+    "builtin": "#1c5e69",
+    "operator": "#4a453e",
+    "variable": "#1e1c19",
+    "attrValue": "#236341",
+    "keyword": "#a8351e",
+    "function": "#1f4e79",
+    "className": "#6e3e1e",
+    "regex": "#8f3246"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/optical-grid-light.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/optical-grid-light.svg",
+      "rendering": "auto",
+      "opacity": 0.36
+    }
+  }
+}

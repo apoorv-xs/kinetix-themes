@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <style>
+    .bg { fill: #f4f1ea; }
+    .reticle { animation: ogl-drift 20s ease-in-out infinite alternate; transform-origin: 720px 360px; }
+    .pulse { animation: ogl-pulse 7s ease-in-out infinite alternate; }
+    @keyframes ogl-drift {
+      0% { transform: translate(0px, 0px); opacity: 0.72; }
+      100% { transform: translate(-10px, 8px); opacity: 0.94; }
+    }
+    @keyframes ogl-pulse {
+      0% { opacity: 0.45; }
+      100% { opacity: 0.88; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reticle, .pulse { animation: none; }
+    }
+  </style>
+  <defs>
+    <pattern id="ogl-minor" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#22201d" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <pattern id="ogl-major" width="192" height="192" patternUnits="userSpaceOnUse">
+      <path d="M 192 0 L 0 0 0 192" fill="none" stroke="#22201d" stroke-opacity="0.095" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.5" fill="#c44127" fill-opacity="0.38"/>
+    </pattern>
+    <radialGradient id="ogl-glow" cx="50%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#fcfaf5" stop-opacity="0.72"/>
+      <stop offset="70%" stop-color="#f4f1ea" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#e9e4d9" stop-opacity="0.35"/>
+    </radialGradient>
+  </defs>
+  <rect class="bg" width="1440" height="900"/>
+  <rect width="1440" height="900" fill="url(#ogl-glow)"/>
+  <rect width="1440" height="900" fill="url(#ogl-minor)"/>
+  <rect width="1440" height="900" fill="url(#ogl-major)"/>
+  <g class="reticle" fill="none" stroke="#2b2824">
+    <circle cx="720" cy="360" r="248" stroke-opacity="0.10" stroke-width="1"/>
+    <circle cx="720" cy="360" r="168" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 9"/>
+    <line x1="436" y1="360" x2="464" y2="360" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="976" y1="360" x2="1004" y2="360" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="720" y1="76" x2="720" y2="104" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="720" y1="616" x2="720" y2="644" stroke-opacity="0.22" stroke-width="1"/>
+  </g>
+  <g stroke="#c44127" stroke-width="1.5" fill="none" class="pulse">
+    <path d="M 48 76 L 48 48 L 76 48"/>
+    <path d="M 1364 48 L 1392 48 L 1392 76"/>
+    <path d="M 48 824 L 48 852 L 76 852"/>
+    <path d="M 1364 852 L 1392 852 L 1392 824"/>
+  </g>
+</svg>
